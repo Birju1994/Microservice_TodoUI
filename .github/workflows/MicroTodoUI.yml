@@ -25,9 +25,9 @@ jobs:
       - name: Azure Login
         uses: Azure/login@v2.3.0
         with:
-          client-id: 85e687ea-17d5-4f33-8a27-ab6c0acbbebf
-          tenant-id: 626ab0a1-5c0b-40d3-8149-55bc50aa2dc7
-          subscription-id: 177162d2-442f-4873-adc5-638825d5f936
+          client-id: f2fe3762-7176-4491-80a4-007dfbe743ea
+          tenant-id: c50441a5-451f-4d97-9a16-6ec3e3dee3d0
+          subscription-id: 762b3486-079b-43e4-bcec-90f087ae5476
 
       - name: Log in to ACR
         run: |
